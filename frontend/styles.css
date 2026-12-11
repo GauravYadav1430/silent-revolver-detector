@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap');
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: #0b1120;
+  color: #e2e8f0;
+  min-height: 100vh;
+}
+
+.mono {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.card {
+  background: #111b2e;
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  box-shadow: 0 12px 28px -16px rgba(0, 0, 0, 0.75);
+}
+
+.tab-btn { transition: all 0.16s ease; }
+.tab-btn.active {
+  background: rgba(16, 185, 129, 0.16);
+  color: #34d399;
+  border-color: rgba(16, 185, 129, 0.45);
+}
+
+.budget-btn.active {
+  background: #059669;
+  color: #ffffff;
+  border-color: #34d399;
+}
+
+.badge-default { background: rgba(16, 185, 129, 0.16); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.35); }
+.badge-safe { background: rgba(244, 63, 94, 0.14); color: #fb7185; border: 1px solid rgba(244, 63, 94, 0.3); }
+.badge-silent { background: rgba(245, 158, 11, 0.16); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.35); }
+
+.row-click { cursor: pointer; transition: background-color 0.12s ease; }
+.row-click:hover { background-color: rgba(52, 211, 153, 0.08); }
